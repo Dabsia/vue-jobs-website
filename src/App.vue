@@ -13,6 +13,6 @@ import JobListings from './components/JobListings.vue';
     <Navbar />
     <Hero title = 'Test Title' subtitle = 'Test Subtitle'/>
     <HomeCards />
-    <JobListings />
+    <JobListings :limit="3" :showBtn = "true" />
   </div>
 </template>
